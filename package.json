@@ -1,0 +1,24 @@
+{
+  "name": "vnt-ai-skills",
+  "version": "1.0.0",
+  "description": "Curated AI Coding Agent Skills, Prompt Engineering Templates & Zero-Dependency CLI Validator by VNT ECOSYSTEM",
+  "type": "module",
+  "scripts": {
+    "list": "node cli/list-skills.mjs",
+    "validate": "node cli/validate-skills.mjs",
+    "test": "node cli/validate-skills.mjs"
+  },
+  "keywords": [
+    "ai-skills",
+    "ai-agents",
+    "prompt-engineering",
+    "skill-md",
+    "automation",
+    "vnt-ecosystem"
+  ],
+  "author": "Vũ Ngọc Trường <vungoctruong22@gmail.com> (https://ngoctruong.cv)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
